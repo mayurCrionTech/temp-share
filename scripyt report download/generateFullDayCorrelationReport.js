@@ -7,6 +7,8 @@ const mongoose = require("mongoose");
 
 const { mongoDbConfig } = require("../src/configs");
 
+const monuri = "mongodb://appadmindtd:4BhJJq4TH%2F%2AYinZk%21EkQ@sascpche0159.che.dc.tbintra.net:12001/paintddt?authSource=admin"
+
 const VehicleStageOccurrence = require(
   "../src/models/mongoDB/analyticsManagement/vehicleStageOccurrence_model"
 );
@@ -109,11 +111,9 @@ async function main() {
   try {
     const { from, to } = validateDate(REPORT_DATE);
 
-    if (!mongoDbConfig.MONGO_DB_URL) {
-      throw new Error("MongoDB connection URL is missing.");
-    }
+  
 
-    await mongoose.connect(mongoDbConfig.MONGO_DB_URL, {
+    await mongoose.connect(monuri, {
       maxPoolSize: 10,
       serverSelectionTimeoutMS: 30000
     });
