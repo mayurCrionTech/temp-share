@@ -1,0 +1,16 @@
+Vehicle Process Report
+
+Cabin Number,306328
+Skid,1029
+Hanger,HA04
+Type,H1S1
+Colour,AW1K
+First Entry,2026-12-16T08:41:59.763Z
+Last Exit,2026-12-16T08:54:56.574Z
+
+Stage ID,Stage Name,Line,Order,Entry Time,Exit Time,Dwell (Seconds),Status,Manual Inspection,Asset Number,Asset Name,Samples,Open
+PT-1,Degreasing Spray,PT,1,2026-12-16T08:41:59.763Z,2026-12-16T08:45:46.178Z,226,recorded,No,40201,PRE DEGREASE-SPRAY,22,No
+PT-2,Degreasing Dip,PT,2,2026-12-16T08:46:18.560Z,2026-12-16T08:50:48.351Z,270,recorded,No,40202,DEGREASE DIP,26,No
+PT-3,Water Rinse 1,PT,3,2026-12-16T08:51:20.672Z,2026-12-16T08:54:24.257Z,184,recorded,No,40203,WATER RINSE 1&2 ,18,No
+PT-4,Water Rinse 2,PT,4,2026-12-16T08:51:20.672Z,2026-12-16T08:54:24.257Z,184,recorded,No,40203,WATER RINSE 1&2 ,18,No
+PT-5,Activation,PT,5,2026-12-16T08:54:35.011Z,2026-12-16T08:54:56.574Z,22,recorded,No,40204,SURFACE ACTIVATION,3,Yes

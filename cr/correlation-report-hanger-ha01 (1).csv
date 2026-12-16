@@ -1,0 +1,120 @@
+Historical Correlation Report
+
+Search By,hanger
+Search Value,ha01
+From,2026-12-15T00:00:00.000Z
+To,2026-12-15T23:59:59.999Z
+
+Cabin Number,Skid,Hanger,Type,Colour,Stage ID,Stage Name,Line,Stage Order,Entry Time,Exit Time,Dwell (Seconds),Parameter,Source,Reference Range,Value,Min,Max,Average,Samples,Status,Reason
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Bath Temperature,Live,50-60 ºC,52,52,52,52,22,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Spray Pressure Bottom,Live,0.9 - 1.1 Bar,0.525,0.475,1,0.8143,22,out_of_range,
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Spray Pressure Top,Live,0.9 - 1.1 Bar,0.595,0.475,1.045,0.8448,22,out_of_range,
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Heat Exchanger ∆P,Live,< 0.7 Bar,0.095,0.095,0.1,0.097,22,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Cyclone Inlet Pressure,Live,2.0 - 2.4 Bar,2,2,2.135,2.1182,22,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Cyclone ∆P,Live,< 0.8 Bar,2,2,2.135,2.1182,22,out_of_range,
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Bag Filter 1 ∆P,Live,< 0.8 Bar,-0.23,-0.23,-0.205,-0.2155,22,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Bag Filter 2 ∆P,Live,< 0.8 Bar,-0.02,-0.025,-0.01,-0.0202,22,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Oil Separator Temperature,Live,80 - 85 °C,81.2143,81.0671,81.288,81.1708,22,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Oil Separator Flow,Log,10-15 LPM,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-1,Degreasing Spray,PT,1,2026-12-15T02:21:12.100Z,2026-12-15T02:24:59.110Z,227,Free Alkali,Log,16-19 Points,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Bath Temperature,Live,52 - 58 ºC,52.4277,52.4277,52.4277,52.4277,28,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Circulation Pressure - LH,Live,1.0 - 1.4 Bar,1.345,1.34,1.355,1.3491,28,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Circulation Pressure - RH,Live,1.0 - 1.5 Bar,1.44,1.425,1.445,1.4386,28,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Circulation Pressure - LH Side,Live,2.6 - 3.0 Bar,0,0,0,0,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Circulation Pressure - Bottom,Live,2.6 - 3.0 Bar,0,0,0,0,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Cyclone Inlet Pressure,Live,3.0 - 3.2 Bar,3,2.335,3.005,2.9361,28,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Cyclone ∆P,Live,< 0.8 Bar,-0.01,-0.055,-0.01,-0.0173,28,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Bag Filter ∆P,Live,< 0.8 Bar,0.05,0.05,0.05,0.05,28,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Heat Exchanger ∆P,Live,< 0.7 Bar,0.495,0.46,0.535,0.5002,28,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Exit Spray Flow,Log,160 - 200 LPM,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-2,Degreasing Dip,PT,2,2026-12-15T02:25:42.324Z,2026-12-15T02:30:33.960Z,292,Free Alkali,Log,16-19 Points,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-3,Water Rinse 1,PT,3,2026-12-15T02:30:55.487Z,2026-12-15T02:34:09.410Z,194,Spray Pressure - Top,Live,0.7 - 0.9 Bar,0,0,0,0,19,out_of_range,
+306146,1067,HA01,H1S1,AW1K,PT-3,Water Rinse 1,PT,3,2026-12-15T02:30:55.487Z,2026-12-15T02:34:09.410Z,194,Spray Pressure - Bottom,Live,0.8 - 1.0 Bar,0,0,0,0,19,out_of_range,
+306146,1067,HA01,H1S1,AW1K,PT-3,Water Rinse 1,PT,3,2026-12-15T02:30:55.487Z,2026-12-15T02:34:09.410Z,194,Free Alkali WR1,Log,< 5 Points,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-3,Water Rinse 1,PT,3,2026-12-15T02:30:55.487Z,2026-12-15T02:34:09.410Z,194,Water Transfer To Degrease,Log,14-19 LPM,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-4,Water Rinse 2,PT,4,2026-12-15T02:30:55.487Z,2026-12-15T02:34:09.410Z,194,Spray Pressure - Top,Not mapped,0.8-1.0 Bar,,,,,,no_data,Not mapped to a PLC tag yet
+306146,1067,HA01,H1S1,AW1K,PT-4,Water Rinse 2,PT,4,2026-12-15T02:30:55.487Z,2026-12-15T02:34:09.410Z,194,Spray Pressure - Bottom,Not mapped,0.7-0.9 Bar,,,,,,no_data,Not mapped to a PLC tag yet
+306146,1067,HA01,H1S1,AW1K,PT-4,Water Rinse 2,PT,4,2026-12-15T02:30:55.487Z,2026-12-15T02:34:09.410Z,194,Free Alkali WR2,Log,< 2 Points,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-5,Activation,PT,5,2026-12-15T02:34:20.210Z,2026-12-15T02:36:50.966Z,151,Circulation Pressure - RH,Live,0.8 - 1.2 Bar,0.96,0.94,0.975,0.9617,15,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-5,Activation,PT,5,2026-12-15T02:34:20.210Z,2026-12-15T02:36:50.966Z,151,Circulation Pressure - LH,Live,0.8 - 1.2 Bar,0.995,0.955,1,0.9867,15,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-5,Activation,PT,5,2026-12-15T02:34:20.210Z,2026-12-15T02:36:50.966Z,151,Circulation Pressure - Bottom,Live,1.8 - 2.2 Bar,1.96,1.85,1.965,1.9313,15,in_range,
+306146,1067,HA01,H1S1,AW1K,PT-5,Activation,PT,5,2026-12-15T02:34:20.210Z,2026-12-15T02:36:50.966Z,151,Exit Spray Flow,Log,160-200 LPM,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-5,Activation,PT,5,2026-12-15T02:34:20.210Z,2026-12-15T02:36:50.966Z,151,Total Concentration Activation,Log,3.0-3.9 Points,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-5,Activation,PT,5,2026-12-15T02:34:20.210Z,2026-12-15T02:36:50.966Z,151,PH Activation,Log,9.0-11.0,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-7,Water Rinse 3,PT,7,2026-12-15T02:42:03.170Z,2026-12-15T02:45:06.452Z,183,Spray Pressure - Top,Live,0.9 - 1.2 Bar,0,0,0,0,18,out_of_range,
+306146,1067,HA01,H1S1,AW1K,PT-7,Water Rinse 3,PT,7,2026-12-15T02:42:03.170Z,2026-12-15T02:45:06.452Z,183,Spray Pressure - Bottom,Live,0.8 - 1.1 Bar,0,0,0,0,18,out_of_range,
+306146,1067,HA01,H1S1,AW1K,PT-7,Water Rinse 3,PT,7,2026-12-15T02:42:03.170Z,2026-12-15T02:45:06.452Z,183,Total Acid,Log,< 5 Points,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,PT-8,Water Rinse 4,PT,8,2026-12-15T02:42:03.170Z,2026-12-15T02:45:06.452Z,183,Spray Pressure - Top,Not mapped,0.9 - 1.2 Bar,,,,,,no_data,Not mapped to a PLC tag yet
+306146,1067,HA01,H1S1,AW1K,PT-8,Water Rinse 4,PT,8,2026-12-15T02:42:03.170Z,2026-12-15T02:45:06.452Z,183,Spray Pressure - Bottom,Not mapped,0.8 - 1.1 Bar,,,,,,no_data,Not mapped to a PLC tag yet
+306146,1067,HA01,H1S1,AW1K,PT-8,Water Rinse 4,PT,8,2026-12-15T02:42:03.170Z,2026-12-15T02:45:06.452Z,183,Total Acid,Log,< 2 Points,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Bath Level,Live,270 ± 30 mm,92.4193,92.3705,93.0159,92.8018,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Bath Temperature,Live,30 - 32 ˚C,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Circulation Pressure - Bottom 1,Live,1.6-2.0 Bar,1.955,1.935,1.96,1.9491,28,in_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Circulation Pressure - Bottom 2,Live,1.6-2.0 Bar,2.15,2.14,2.155,2.147,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Circulation Pressure - Bottom 3,Live,1.6-2.0 Bar,1.905,1.89,1.905,1.8993,28,in_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Circulation Pressure - Bottom 4,Live,1.6-2.0 Bar,1.96,1.945,1.965,1.9571,28,in_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Circulation Pressure - Inlet Wall,Live,1.8-2.2 Bar,2.04,2.03,2.05,2.0396,28,in_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Circulation Pressure - Sub Tank,Live,0.5-0.9 Bar,0.94,0.94,0.945,0.9409,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Circulation Pressure - RH,Live,0.8-1.2 Bar,0.78,0.78,0.78,0.78,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Circulation Pressure - LH,Live,0.8-1.2 Bar,0.875,0.875,0.875,0.875,28,in_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Paint filter 1 ∆P,Live,< 0.8 Bar,0.04,0.035,0.04,0.0375,28,in_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Paint filter 2 ∆P,Live,< 0.8 Bar,-0.01,-0.01,0,-0.0064,28,in_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,HEAT EXCHANGER ∆P,Live,< 0.2 Bar,0.05,0.045,0.055,0.0529,28,in_range,
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Exit Spray Flow,Log,120-140 LPM,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Solids Content,Log,22-24,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Ash Content,Log,20-24,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,PH,Log,5.5-6.1,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Conductivity,Log,1200-2400 µs/cm,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-1,E-Coat,ED,1,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,MEQ,Log,23-31 Mmol,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-2,Anolyte,ED,2,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Conductivity,Live,500 - 1000 µs/cm,0.7144,0.7056,0.7144,0.7101,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,ED-2,Anolyte,ED,2,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Flow Total,Log,60 - 90 LPM,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-2,Anolyte,ED,2,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Flow Individual Cell,Log,2.0 - 3.0 LPM,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-3,UF System,ED,3,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Flux Rate,Live,> 1950 LPH,76.4078,76.0949,76.5298,76.2625,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,ED-3,UF System,ED,3,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Inlet Pressure,Live,3.3 - 4.1 Bar,0,0,0,0,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,ED-3,UF System,ED,3,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Back Pressure,Live,1.5 -1.8 Bar,0,0,0,0,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,ED-3,UF System,ED,3,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,BAG FILTER ∆P,Live,< 0.8 Bar,3.795,3.795,3.795,3.795,28,out_of_range,
+306146,1067,HA01,H1S1,AW1K,ED-3,UF System,ED,3,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Flux Rate Module (any 4 of 5),Log,> 500 LPH,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-3,UF System,ED,3,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,Permeate Transfer Flow,Log,7300 -7500 LPH,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-3,UF System,ED,3,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,PH,Log,5.2-5.9,,,,,0,no_data,No reading in this window
+306146,1067,HA01,H1S1,AW1K,ED-4,After DI Rinse,ED,4,2026-12-15T02:50:40.835Z,2026-12-15T02:55:32.211Z,291,DI Water Spray Flow,Log,80-120 LPH,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Bath Temperature,Live,50-60 ºC,52,52,52,52,21,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Spray Pressure Bottom,Live,0.9 - 1.1 Bar,0.535,0.475,1.015,0.831,21,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Spray Pressure Top,Live,0.9 - 1.1 Bar,0.595,0.47,1.05,0.855,21,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Heat Exchanger ∆P,Live,< 0.7 Bar,0.1,0.095,0.1,0.0971,21,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Cyclone Inlet Pressure,Live,2.0 - 2.4 Bar,1.945,1.945,2.14,2.1195,21,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Cyclone ∆P,Live,< 0.8 Bar,1.945,1.945,2.14,2.1195,21,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Bag Filter 1 ∆P,Live,< 0.8 Bar,-0.215,-0.22,-0.205,-0.2124,21,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Bag Filter 2 ∆P,Live,< 0.8 Bar,-0.02,-0.03,-0.01,-0.021,21,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Oil Separator Temperature,Live,80 - 85 °C,72.4523,70.6115,72.5996,71.6704,21,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Oil Separator Flow,Log,10-15 LPM,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:22:10.975Z,2026-12-15T03:25:47.288Z,216,Free Alkali,Log,16-19 Points,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Bath Temperature,Live,50-60 ºC,52,52,52,52,5,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Spray Pressure Bottom,Live,0.9 - 1.1 Bar,0.535,0.535,1.01,0.641,5,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Spray Pressure Top,Live,0.9 - 1.1 Bar,0.595,0.595,1.05,0.763,5,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Heat Exchanger ∆P,Live,< 0.7 Bar,0.1,0.095,0.1,0.097,5,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Cyclone Inlet Pressure,Live,2.0 - 2.4 Bar,1.945,1.945,2.14,2.092,5,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Cyclone ∆P,Live,< 0.8 Bar,1.945,1.945,2.14,2.092,5,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Bag Filter 1 ∆P,Live,< 0.8 Bar,-0.215,-0.215,-0.21,-0.213,5,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Bag Filter 2 ∆P,Live,< 0.8 Bar,-0.02,-0.02,-0.01,-0.017,5,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Oil Separator Temperature,Live,80 - 85 °C,72.4523,72.4523,72.5996,72.5554,5,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Oil Separator Flow,Log,10-15 LPM,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-1,Degreasing Spray,PT,1,2026-12-15T03:25:04.037Z,2026-12-15T03:25:47.288Z,43,Free Alkali,Log,16-19 Points,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-3,Water Rinse 1,PT,3,2026-12-15T03:31:54.344Z,2026-12-15T03:35:08.359Z,194,Spray Pressure - Top,Live,0.7 - 0.9 Bar,0,0,0,0,19,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-3,Water Rinse 1,PT,3,2026-12-15T03:31:54.344Z,2026-12-15T03:35:08.359Z,194,Spray Pressure - Bottom,Live,0.8 - 1.0 Bar,0,0,0,0,19,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-3,Water Rinse 1,PT,3,2026-12-15T03:31:54.344Z,2026-12-15T03:35:08.359Z,194,Free Alkali WR1,Log,< 5 Points,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-3,Water Rinse 1,PT,3,2026-12-15T03:31:54.344Z,2026-12-15T03:35:08.359Z,194,Water Transfer To Degrease,Log,14-19 LPM,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-4,Water Rinse 2,PT,4,2026-12-15T03:31:54.344Z,2026-12-15T03:35:08.359Z,194,Spray Pressure - Top,Not mapped,0.8-1.0 Bar,,,,,,no_data,Not mapped to a PLC tag yet
+306159,1058,HA01,H1D1,AY1K,PT-4,Water Rinse 2,PT,4,2026-12-15T03:31:54.344Z,2026-12-15T03:35:08.359Z,194,Spray Pressure - Bottom,Not mapped,0.7-0.9 Bar,,,,,,no_data,Not mapped to a PLC tag yet
+306159,1058,HA01,H1D1,AY1K,PT-4,Water Rinse 2,PT,4,2026-12-15T03:31:54.344Z,2026-12-15T03:35:08.359Z,194,Free Alkali WR2,Log,< 2 Points,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-5,Activation,PT,5,2026-12-15T03:35:19.127Z,2026-12-15T03:37:49.924Z,151,Circulation Pressure - RH,Live,0.8 - 1.2 Bar,0.965,0.935,0.97,0.9603,15,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-5,Activation,PT,5,2026-12-15T03:35:19.127Z,2026-12-15T03:37:49.924Z,151,Circulation Pressure - LH,Live,0.8 - 1.2 Bar,0.995,0.96,1.005,0.9883,15,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-5,Activation,PT,5,2026-12-15T03:35:19.127Z,2026-12-15T03:37:49.924Z,151,Circulation Pressure - Bottom,Live,1.8 - 2.2 Bar,1.965,1.85,1.965,1.9343,15,in_range,
+306159,1058,HA01,H1D1,AY1K,PT-5,Activation,PT,5,2026-12-15T03:35:19.127Z,2026-12-15T03:37:49.924Z,151,Exit Spray Flow,Log,160-200 LPM,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-5,Activation,PT,5,2026-12-15T03:35:19.127Z,2026-12-15T03:37:49.924Z,151,Total Concentration Activation,Log,3.0-3.9 Points,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-5,Activation,PT,5,2026-12-15T03:35:19.127Z,2026-12-15T03:37:49.924Z,151,PH Activation,Log,9.0-11.0,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-7,Water Rinse 3,PT,7,2026-12-15T03:43:13.340Z,2026-12-15T03:46:16.790Z,183,Spray Pressure - Top,Live,0.9 - 1.2 Bar,0,0,0,0,18,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-7,Water Rinse 3,PT,7,2026-12-15T03:43:13.340Z,2026-12-15T03:46:16.790Z,183,Spray Pressure - Bottom,Live,0.8 - 1.1 Bar,0,0,0,0,18,out_of_range,
+306159,1058,HA01,H1D1,AY1K,PT-7,Water Rinse 3,PT,7,2026-12-15T03:43:13.340Z,2026-12-15T03:46:16.790Z,183,Total Acid,Log,< 5 Points,,,,,0,no_data,No reading in this window
+306159,1058,HA01,H1D1,AY1K,PT-8,Water Rinse 4,PT,8,2026-12-15T03:43:13.340Z,2026-12-15T03:46:16.790Z,183,Spray Pressure - Top,Not mapped,0.9 - 1.2 Bar,,,,,,no_data,Not mapped to a PLC tag yet
+306159,1058,HA01,H1D1,AY1K,PT-8,Water Rinse 4,PT,8,2026-12-15T03:43:13.340Z,2026-12-15T03:46:16.790Z,183,Spray Pressure - Bottom,Not mapped,0.8 - 1.1 Bar,,,,,,no_data,Not mapped to a PLC tag yet
+306159,1058,HA01,H1D1,AY1K,PT-8,Water Rinse 4,PT,8,2026-12-15T03:43:13.340Z,2026-12-15T03:46:16.790Z,183,Total Acid,Log,< 2 Points,,,,,0,no_data,No reading in this window
